@@ -1,1 +1,1 @@
-Just trying some things out.
+Not much to see, just hosting files for a web page and trying out some stuff. Mostly bootstrap-y stuff. Mostly.
